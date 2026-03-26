@@ -12,7 +12,13 @@ Senaryo seç · ismini gir · yazışmayı üret · screenshot al · paylaş
 
 ## Ne Bu?
 
-WhatsACM, Altay Cem Meriç ile hiç yaşanmamış ama yaşanmış gibi duran WhatsApp yazışmaları üreten bir web uygulamasıdır. Tamamen statiktir, API çağrısı yapmaz, token yakmaz.
+Herkesin bir ACM anısı var. Olmayanın da olması lazım. Adalet bu.
+
+WhatsACM, Altay Cem Meriç ile hiç yaşanmamış ama yaşanmış gibi duran WhatsApp yazışmaları üretir. İftara iki kişi gelecekti tek başına geldi, gece üçte aradı kader nedir diye sordu, 500 lira istedi manevi borç saydı. Klasikler.
+
+API çağrısı yok, token yakılmıyor, sunucu yok. Tamamen statik. Senin tarayıcın, senin anın. `npm run dev` de, üret, screenshot al, twitter'a at.
+
+Kimse zarar görmedi bu süreçte. ACM görürse güler. Gülmezse de biz güleriz, yeter.
 
 ## Özellikler
 
@@ -30,6 +36,8 @@ npm install
 npm run dev
 ```
 
+Hepsi bu. Framework seçimi, config dosyası, environment variable derdi yok. `npm install` çalışıyorsa hayat güzel demektir.
+
 ## Teknolojiler
 
 | | |
@@ -39,9 +47,13 @@ npm run dev
 | **Styling** | Tailwind CSS v4 |
 | **Screenshot** | html-to-image |
 
-## Katkıda Bulunma
+## Senaryo Ekle
 
-PR'lar açıktır. Yeni senaryo eklemek için `src/lib/presets.ts` dosyasına bak. ACM mesajlarında `{{name}}` kullanarak kullanıcı adını göm.
+Herkesin bir ACM hikayesi var. Seninkini de ekle.
+
+`src/lib/presets.ts` dosyasını aç. Format basit. `sender` ya `"acm"` ya `"user"`. ACM mesajlarında `{{name}}` yaz, kullanıcının adı oraya gelir. ACM gibi konuş, ağdalı ol, kendinden çok emin ol, arada felsefi bir şey bırak ortaya, sonra dön normal hayata.
+
+PR at. Senaryonun komikse alırız. Komik değilse de alırız belki, standartlarımız o kadar yüksek değil.
 
 ## Lisans
 
