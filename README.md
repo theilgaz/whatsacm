@@ -1,73 +1,48 @@
-# React + TypeScript + Vite
+<div align="center">
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+# WhatsACM
 
-Currently, two official plugins are available:
+**Altay Cem Meriç ile hayali WhatsApp yazışması üretici.**
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+Senaryo seç · ismini gir · yazışmayı üret · screenshot al · paylaş
 
-## React Compiler
+[whatsacm.ilg.az](https://whatsacm.ilg.az)
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+</div>
 
-## Expanding the ESLint configuration
+## Ne Bu?
 
-If you are developing a production application, we recommend updating the configuration to enable type-aware lint rules:
+WhatsACM, Altay Cem Meriç ile hiç yaşanmamış ama yaşanmış gibi duran WhatsApp yazışmaları üreten bir web uygulamasıdır. Tamamen statiktir, API çağrısı yapmaz, token yakmaz.
 
-```js
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
+## Özellikler
 
-      // Remove tseslint.configs.recommended and replace with this
-      tseslint.configs.recommendedTypeChecked,
-      // Alternatively, use this for stricter rules
-      tseslint.configs.strictTypeChecked,
-      // Optionally, add this for stylistic rules
-      tseslint.configs.stylisticTypeChecked,
+- **6 hazır senaryo** · iftardan kedi ismine, borç parasından gece 3 felsefesine
+- **Gerçekçi telefon mockup** · WhatsApp arayüzü, typing indicator, mesaj animasyonları
+- **Screenshot** · PNG olarak indir, panoya kopyala veya doğrudan paylaş
+- **Kişiselleştirme** · İsmini gir, ACM sana isminle hitap etsin
 
-      // Other configs...
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
+## Kurulum
+
+```bash
+git clone https://github.com/theilgaz/whatsacm.git
+cd whatsacm
+npm install
+npm run dev
 ```
 
-You can also install [eslint-plugin-react-x](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-x) and [eslint-plugin-react-dom](https://github.com/Rel1cx/eslint-react/tree/main/packages/plugins/eslint-plugin-react-dom) for React-specific lint rules:
+## Teknolojiler
 
-```js
-// eslint.config.js
-import reactX from 'eslint-plugin-react-x'
-import reactDom from 'eslint-plugin-react-dom'
+| | |
+|---|---|
+| **Framework** | React 19 + TypeScript |
+| **Build** | Vite |
+| **Styling** | Tailwind CSS v4 |
+| **Screenshot** | html-to-image |
 
-export default defineConfig([
-  globalIgnores(['dist']),
-  {
-    files: ['**/*.{ts,tsx}'],
-    extends: [
-      // Other configs...
-      // Enable lint rules for React
-      reactX.configs['recommended-typescript'],
-      // Enable lint rules for React DOM
-      reactDom.configs.recommended,
-    ],
-    languageOptions: {
-      parserOptions: {
-        project: ['./tsconfig.node.json', './tsconfig.app.json'],
-        tsconfigRootDir: import.meta.dirname,
-      },
-      // other options...
-    },
-  },
-])
-```
+## Katkıda Bulunma
+
+PR'lar açıktır. Yeni senaryo eklemek için `src/lib/presets.ts` dosyasına bak. ACM mesajlarında `{{name}}` kullanarak kullanıcı adını göm.
+
+## Lisans
+
+[MIT](LICENSE)
